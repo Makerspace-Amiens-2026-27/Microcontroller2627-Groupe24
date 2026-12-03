@@ -8,7 +8,7 @@ nav_order: 1
 
 # Boîtier
 
-{: .a_modifier }
+{: .a_modifier -> pas de modif sur le boitier pour l'instant }
 > Page d'exemple pour **un** sous-ensemble mécanique : dupliquez-la pour chaque
 > sous-ensemble et renommez-la.
 
