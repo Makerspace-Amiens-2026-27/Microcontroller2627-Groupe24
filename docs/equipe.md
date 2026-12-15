@@ -19,8 +19,8 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Marouf Lilo | I2 | [@ChakatStarchaser](https://github.com/ChakatStarchaser) |
+|Vilain Emma | I2 | [@vilain-emma](https://github.com/vilain-emma) |
 
 ## Rôles
 

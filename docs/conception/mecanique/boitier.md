@@ -28,3 +28,11 @@ itérations : ce qui n'a pas marché sur la version 1 et ce que vous avez chang�
 Procédé, réglages, temps de fabrication. Les fichiers sont dans le repo :
 [impression 3D]({{ site.gh_edit_repository }}/tree/main/project/mcad/3d-print),
 [découpe laser]({{ site.gh_edit_repository }}/tree/main/project/mcad/laser-cutting).
+
+
+<img src="joystick" alt="">
+
+![forest](images/joystick.jpg)
+
+<img src="docs/assets/images/boitier.jpg" controls title="boitier console" style="width: 100%;"></img>
+  
