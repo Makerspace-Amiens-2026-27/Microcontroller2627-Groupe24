@@ -10,6 +10,6 @@ Faire Game Boy avec materiels fournis,
 Puis programmation jeu Snake (avec multijoueur) avec gestion menu/partie/fin.
 
 ### Équipe du projet:
-Marouf Lilo, Vilain Emma & Legret Brett
+Marouf Lilo, Vilain Emma (& Legret Brett-> pas resté longtemps)
 
-A savoir que le boitier de la console nous sera envoyer par l'equipe makerspace(Alban, Camille et Adrien).
+    A noter: le boitier de la console nous sera envoyer par l'equipe makerspace(Alban, Camille et Adrien).
