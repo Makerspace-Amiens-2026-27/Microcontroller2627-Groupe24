@@ -14,6 +14,9 @@ nav_order: 1
 
 ## Rôle
 
+La carte sert à 
+
+Relié à écran, joystick, bouton, condensateur
 Que fait cette carte ? À quoi est-elle reliée ?
 
 ## Schéma

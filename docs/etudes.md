@@ -28,7 +28,7 @@ title: Études et choix techniques
 
 ## Pré-étude de faisabilité
 
-{: .a_modifier }
+{: .a_modifier } 
 > Quels points techniques vous inquiétaient, et comment les avez-vous testés
 > rapidement (montage sur platine d'essai, pièce imprimée de test…) ? Résultats ?
 > Vous pouvez résumer ici et détailler les protocoles et mesures dans la page
